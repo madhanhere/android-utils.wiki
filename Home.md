@@ -20,16 +20,15 @@ Welcome to the android-utils wiki!
 
 _Add `mavenLocal() `inside allprojects..._
 
-`allprojects {`
+`
+allprojects {
+    repositories {
+        jcenter()
+        mavenLocal()
+    }
+}
+`
 
-    `repositories {`
-
-        `jcenter()`
-
-        `mavenLocal()`
-
-    `}`
-`}`
 
 
 ## **How To Use**
