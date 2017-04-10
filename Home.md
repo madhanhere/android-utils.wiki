@@ -20,17 +20,17 @@ Welcome to the android-utils wiki!
 
 _Add `mavenLocal() `inside allprojects..._
 
-`allprojects {`
-    `repositories {`
-        `jcenter()`
-        `mavenLocal()`
+`allprojects {
+    repositories {
+        jcenter()
+        mavenLocal()
 
-    `}`
-`}`
+    }
+}`
 
 ## **How To Use**
 
-**### To check internet connection**
+### **To check internet connection**
 
 `AndroidUtils.isInternetAvailable(context);`
 
@@ -38,13 +38,13 @@ _Show Custom Toast message to user if internet is not available:_
 
 `AndroidUtils.isInternetAvailable(Context context, String msg);`
 
-**### To check empty EditText**
+### **To check empty EditText**
 
 _To check single EditText:_
 
 `AndroidUtils.nonEmpty(EditText editText)`
 
-_To check single EditText and so validation message if EditText is empty:_
+_To check single EditText and show validation message if EditText is empty:_
 
 `AndroidUtils.nonEmpty(Context context, EditText editText, String msg)`
 
@@ -68,7 +68,7 @@ _To show validation message if email is not valid:_
 
 `AndroidUtils.validateEmail(Context context, EditText editText, String msg);`
 
-**### To check EditText Minimum Length ***
+**### To check EditText Minimum Length**
 
 `AndroidUtils.matchMinLength(EditText editText, int length);`
 
@@ -82,15 +82,15 @@ _To show validation message if minimum length is not matched:_
 
 _To show validation message if minimum length is not matched:_
 
-`AndroidUtils.matchLength(Context context, EditText editText, int length, String msg);`
+_AndroidUtils.matchLength(Context context, EditText editText, int length, String msg);_
 
 **### To check Two or more EditText values are identical against an EditText**
 
-`AndroidUtils.matchText(EditText targetEditText, EditText text1, EditText2);
+`AndroidUtils.matchText(EditText targetEditText, EditText text1, EditText2)`
 
 _To show validation message if any of EditText is not matched against mentioned EditText value:_
 
-`AndroidUtils.matchText(Context context, String msg, EditText targetEditText, EditText text1, EditText2);
+`AndroidUtils.matchText(Context context, String msg, EditText targetEditText, EditText text1, EditText2);`
 
 **### To check special character is there or not**
 
@@ -110,21 +110,19 @@ _To show validation message if mobile number validation fails:_
 
 **### To validate mobile number against particular pattern**
 
-Example patter:
-
 `AndroidUtils.mobileNumberValidation(EditText editText, Pattern pattern);`
 
 _To show validation message if mobile number validation fails:_
 
 `AndroidUtils.mobileNumberValidation(Context context, EditText editText, Pattern pattern, String msg);`
 
-**###To validate mobile number with minimum and maximum length**
+**### To validate mobile number with minimum and maximum length**
 
-`AndroidUtils.mobileNumberValidation(EditText editText, int minimum, int maximum)`;
+`AndroidUtils.mobileNumberValidation(EditText editText, int minimum, int maximum);`
 
 _To show validation message if mobile number validation fails:_
 
-`AndroidUtils.mobileNumberValidation(Context context, EditText editText, int minimum, int maximum, String msg)`;
+`AndroidUtils.mobileNumberValidation(Context context, EditText editText, int minimum, int maximum, String msg);`
 
 
 
