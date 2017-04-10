@@ -22,10 +22,15 @@ _Add `mavenLocal() `inside allprojects..._
 
 `
 allprojects {
+
     repositories {
+
         jcenter()
+
         mavenLocal()
+
     }
+
 }
 `
 
