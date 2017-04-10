@@ -56,7 +56,7 @@ _To check single EditText and show validation message if EditText is empty:_
 
 `AndroidUtils.nonEmpty(Context context, EditText editText, String msg)`
 
-**### To check multiple EditText**
+### **To check multiple EditText**
 
 `AndroidUtils.checkAllEditTexts(EditText text1, EditText text2,... EditText text_n);`
 
