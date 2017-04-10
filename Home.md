@@ -20,7 +20,8 @@ Welcome to the android-utils wiki!
 
 _Add `mavenLocal() `inside allprojects..._
 
-allprojects {
+`allprojects {
+
     repositories {
 
         jcenter()
@@ -28,7 +29,7 @@ allprojects {
         mavenLocal()
 
     }
-}
+}`
 
 
 ## **How To Use**
